@@ -8,7 +8,7 @@
 ## 镜像
 
 - GitHub：https://github.com/a368359418/kaxiaopu-market
-- Gitee：https://gitee.com/lu-wulei/kaxiaopu-market
+- Gitee：https://gitee.com/kaxiaopu/kaxiaopu-market
 
 两个仓内容同源；以 GitHub 为主。Gitee 镜像若因平台限制更新滞后，以 GitHub 为准。
 

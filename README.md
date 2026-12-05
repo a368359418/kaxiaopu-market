@@ -131,7 +131,7 @@
 两边的钱路一样：都由有支付牌照的支付机构收付清算，平台不触碰资金。
 
 **接入资料（想自己接 API、或者要转给技术同事的，直接发这两个链接）**：
-[GitHub](https://github.com/a368359418/kaxiaopu-open-platform) ｜ [Gitee 镜像](https://gitee.com/lu-wulei/kaxiaopu-open-platform) —— 15 篇文档、四语言签名示例、本地收银 demo，**不需要先申请账号就能看**。
+[GitHub](https://github.com/a368359418/kaxiaopu-open-platform) ｜ [Gitee 镜像](https://gitee.com/kaxiaopu/kaxiaopu-open-platform) —— 15 篇文档、四语言签名示例、本地收银 demo，**不需要先申请账号就能看**。
 
 ## 常见问题
 

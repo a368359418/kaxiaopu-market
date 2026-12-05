@@ -13,13 +13,13 @@
       "bytes": 717
     },
     "PUBLISHING.md": {
-      "sha256": "d22f8748782df42875f99604388c985f8893e6d36859c6d22483d54885910d90",
+      "sha256": "bced30b699eebb4f6d1caaa399bb760f52cc501067a2ec332b039508465f8824",
       "bytes": 863
     },
     "README.md": {
-      "sha256": "bd0d18a2d7be23a62826d4062443ab822189ba5ffa176fb5d3965d138dc6ca5d",
+      "sha256": "83149ee233cc8824881065715d74c609e139dd184dd5a142d237dc327c74ba8a",
       "bytes": 9648
     }
   },
-  "contentHash": "06cc3b257c923a6c675ff5cc472db0f3e7baacae03c7a1cc76acc7fbaeee265f"
+  "contentHash": "dfe7b1a68696ebcbd7ffca56d3266cf1f8207d0432e104f70c6e8d7f912a249d"
 }
