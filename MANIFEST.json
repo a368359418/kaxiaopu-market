@@ -1,0 +1,25 @@
+{
+  "name": "卡小铺卖家开店说明",
+  "repo": "kaxiaopu-market",
+  "version": "1.0.0",
+  "date": "2026-12-05",
+  "site": "https://pay.ilinlink.com",
+  "openPlatform": "https://open.ilinlink.com",
+  "style": "产品说明（非接口文档）",
+  "contentLicense": "CC BY 4.0",
+  "files": {
+    "LICENSE": {
+      "sha256": "4e4dff941d78bc7fb0cf6896ac325e70d6173836e4d6d34704ce07879601d78f",
+      "bytes": 717
+    },
+    "PUBLISHING.md": {
+      "sha256": "d22f8748782df42875f99604388c985f8893e6d36859c6d22483d54885910d90",
+      "bytes": 863
+    },
+    "README.md": {
+      "sha256": "bd0d18a2d7be23a62826d4062443ab822189ba5ffa176fb5d3965d138dc6ca5d",
+      "bytes": 9648
+    }
+  },
+  "contentHash": "06cc3b257c923a6c675ff5cc472db0f3e7baacae03c7a1cc76acc7fbaeee265f"
+}
